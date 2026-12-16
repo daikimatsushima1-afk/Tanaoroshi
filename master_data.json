@@ -6,7 +6,7 @@
       "name": "1160BK",
       "jan": "123456",
       "category": "Safe",
-      "shelf": "005",
+      "shelf": "10",
       "pqty": 12,
       "pqty2": null,
       "unit": "台",
@@ -25,12 +25,12 @@
       "bookStock": 108
     },
     {
-      "id": "10",
+      "id": "5",
       "sku": "JTW205GGL",
       "name": "JTW205GGL",
       "jan": "34567",
       "category": "Padlock",
-      "shelf": "10",
+      "shelf": "5",
       "pqty": 6,
       "pqty2": null,
       "unit": "台",
@@ -73,5 +73,5 @@
     "Outlet"
   ],
   "inv": {},
-  "updatedAt": "2026-12-16 18:33:08"
+  "updatedAt": "2026-12-16 18:43:21"
 }
