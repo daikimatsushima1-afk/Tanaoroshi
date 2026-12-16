@@ -6,7 +6,7 @@
       "name": "1160BK",
       "jan": "123456",
       "category": "Safe",
-      "shelf": "5",
+      "shelf": "005",
       "pqty": 12,
       "pqty2": null,
       "unit": "台",
@@ -73,5 +73,5 @@
     "Outlet"
   ],
   "inv": {},
-  "updatedAt": "2026-12-16 18:27:19"
+  "updatedAt": "2026-12-16 18:32:10"
 }
