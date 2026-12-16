@@ -4,37 +4,49 @@
       "id": "5",
       "sku": "1160BK",
       "name": "1160BK",
-      "jan": "49074018092",
+      "jan": "123456",
       "category": "Safe",
       "shelf": "5",
-      "pqty": 54,
-      "pqty2": 2,
+      "pqty": 12,
+      "pqty2": null,
       "unit": "台",
       "bookStock": 54
     },
     {
-      "id": "20",
-      "sku": "CHW20101",
-      "name": "CHW20101",
-      "jan": "49074022402",
+      "id": "6",
+      "sku": "1160BK",
+      "name": "1160BK",
+      "jan": "123456",
       "category": "Safe",
-      "shelf": "21",
-      "pqty": 24,
-      "pqty2": 2,
+      "shelf": "6",
+      "pqty": 12,
+      "pqty2": null,
       "unit": "台",
-      "bookStock": 24
+      "bookStock": 108
     },
     {
       "id": "10",
       "sku": "JTW205GGL",
       "name": "JTW205GGL",
-      "jan": "49074023829",
-      "category": "Safe",
+      "jan": "34567",
+      "category": "Padlock",
       "shelf": "10",
-      "pqty": 4,
+      "pqty": 6,
       "pqty2": null,
       "unit": "台",
       "bookStock": 8
+    },
+    {
+      "id": "7",
+      "sku": "2300",
+      "name": "2300",
+      "jan": "987654",
+      "category": "Padlock",
+      "shelf": "7",
+      "pqty": 24,
+      "pqty2": null,
+      "unit": "個",
+      "bookStock": 30
     }
   ],
   "users": [
@@ -61,5 +73,5 @@
     "Outlet"
   ],
   "inv": {},
-  "updatedAt": "2026-12-16 13:15:21"
+  "updatedAt": "2026-12-16 18:27:19"
 }
