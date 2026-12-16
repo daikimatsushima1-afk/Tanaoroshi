@@ -6,23 +6,11 @@
       "name": "1160BK",
       "jan": "49074018092",
       "category": "Safe",
-      "shelf": "12",
+      "shelf": "10",
       "pqty": 54,
       "pqty2": 2,
       "unit": "台",
       "bookStock": 54
-    },
-    {
-      "id": "11",
-      "sku": "1160BK",
-      "name": "1160BK",
-      "jan": "49074018092",
-      "category": "Safe",
-      "shelf": "11",
-      "pqty": 54,
-      "pqty2": 2,
-      "unit": "台",
-      "bookStock": 108
     },
     {
       "id": "20",
@@ -37,16 +25,16 @@
       "bookStock": 24
     },
     {
-      "id": "21",
-      "sku": "CHW20101",
-      "name": "CHW20101",
-      "jan": "49074022402",
+      "id": "30",
+      "sku": "JTW205GGL",
+      "name": "JTW205GGL",
+      "jan": "49074023829",
       "category": "Safe",
-      "shelf": "21",
-      "pqty": 24,
-      "pqty2": 2,
+      "shelf": "005",
+      "pqty": 4,
+      "pqty2": null,
       "unit": "台",
-      "bookStock": 12
+      "bookStock": 8
     }
   ],
   "users": [
@@ -73,5 +61,5 @@
     "Outlet"
   ],
   "inv": {},
-  "updatedAt": "2026-12-16 12:03:40"
+  "updatedAt": "2026-12-16 12:56:12"
 }
