@@ -1,12 +1,12 @@
 {
   "items": [
     {
-      "id": "1160BK@1797414504990",
+      "id": "12",
       "sku": "1160BK",
       "name": "1160BK",
       "jan": "123456",
       "category": "Safe",
-      "shelf": "",
+      "shelf": "12",
       "pqty": 12,
       "pqty2": null,
       "unit": "台",
@@ -47,6 +47,18 @@
       "pqty2": null,
       "unit": "個",
       "bookStock": 30
+    },
+    {
+      "id": "100",
+      "sku": "TEST",
+      "name": "TEST",
+      "jan": "9898",
+      "category": "Safe",
+      "shelf": "100",
+      "pqty": 4,
+      "pqty2": null,
+      "unit": "台",
+      "bookStock": 30
     }
   ],
   "users": [
@@ -73,5 +85,5 @@
     "Outlet"
   ],
   "inv": {},
-  "updatedAt": "2026-12-16 18:49:12"
+  "updatedAt": "2026-12-17 09:57:49"
 }
