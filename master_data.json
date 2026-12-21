@@ -1,40 +1,40 @@
 {
   "items": [
     {
-      "id": "10",
-      "sku": "1160BK",
-      "name": "1160BK",
-      "jan": "49074018092",
+      "id": "004",
+      "sku": "JBS-F310",
+      "name": "JBS-F310",
+      "jan": "12345678",
       "category": "Safe",
-      "shelf": "10",
-      "pqty": 54,
-      "pqty2": 2,
+      "shelf": "004",
+      "pqty": 8,
+      "pqty2": 12,
       "unit": "台",
-      "bookStock": 54
+      "bookStock": 122
     },
     {
-      "id": "20",
-      "sku": "1160BK",
-      "name": "1160BK",
-      "jan": "49074018092",
+      "id": "0-14",
+      "sku": "X055K",
+      "name": "X055K",
+      "jan": "23456789",
       "category": "Safe",
-      "shelf": "20",
-      "pqty": 54,
-      "pqty2": 2,
-      "unit": "台",
-      "bookStock": 108
-    },
-    {
-      "id": "30",
-      "sku": "JTW205GGL",
-      "name": "JTW205GGL",
-      "jan": "49074025205",
-      "category": "Safe",
-      "shelf": "30",
-      "pqty": 4,
+      "shelf": "0-14",
+      "pqty": 44,
       "pqty2": null,
       "unit": "台",
-      "bookStock": 8
+      "bookStock": 208
+    },
+    {
+      "id": "0-12",
+      "sku": "JFBWLZ1",
+      "name": "JFBWLZ1",
+      "jan": "34456789",
+      "category": "Safe",
+      "shelf": "0-12",
+      "pqty": 2520,
+      "pqty2": 210,
+      "unit": "台",
+      "bookStock": 8250
     }
   ],
   "users": [
@@ -69,5 +69,5 @@
     "Outlet"
   ],
   "inv": {},
-  "updatedAt": "2026-12-20 17:13:47"
+  "updatedAt": "2026-12-21 16:29:12"
 }
