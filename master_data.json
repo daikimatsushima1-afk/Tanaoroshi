@@ -3035,6 +3035,18 @@
       "pqty2": 4,
       "unit": "コ",
       "bookStock": 41
+    },
+    {
+      "id": "105",
+      "sku": "JF082ET",
+      "name": "JF082ET",
+      "jan": "49074023829",
+      "category": "Safe",
+      "shelf": "105",
+      "pqty": 8,
+      "pqty2": 0,
+      "unit": "台",
+      "bookStock": 0
     }
   ],
   "users": [
@@ -3092,5 +3104,5 @@
     "Padlock"
   ],
   "inv": {},
-  "updatedAt": "2026-12-25 10:54:46"
+  "updatedAt": "2026-12-25 20:02:50"
 }
