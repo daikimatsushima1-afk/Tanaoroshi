@@ -2022,7 +2022,7 @@
       "name": "5406JAD",
       "jan": "71649281341",
       "category": "Padlock",
-      "shelf": "000-016-4",
+      "shelf": "000-003-3",
       "pqty": 4,
       "pqty2": null,
       "unit": "コ",
@@ -3092,5 +3092,5 @@
     "Padlock"
   ],
   "inv": {},
-  "updatedAt": "2026-12-25 10:37:42"
+  "updatedAt": "2026-12-25 10:54:46"
 }
